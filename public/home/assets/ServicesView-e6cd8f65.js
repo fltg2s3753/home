@@ -1,1 +1,0 @@
-import{o as a,c,a as e,F as s,_ as t,S as r}from"./index-713c1a9f.js";const l={__name:"ServicesView",setup(i){return(n,o)=>(a(),c(s,null,[e(t,{title:"Services",list:"Services"}),e(r)],64))}};export{l as default};

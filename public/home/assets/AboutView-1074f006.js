@@ -1,1 +1,0 @@
-import{o as a,c as t,a as e,F as s,_ as c,b as _,S as o,d as n}from"./index-713c1a9f.js";const u={__name:"AboutView",setup(r){return(i,m)=>(a(),t(s,null,[e(c,{title:"About Us",list:"About"}),e(_),e(o),e(n)],64))}};export{u as default};

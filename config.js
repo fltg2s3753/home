@@ -1,8 +1,8 @@
 const path = require("path");
 const rootDir = require("./util/path");
 
-const siteUrl = "https://fleetgo2shipping.com";
-const frontEndUrl = "https://fleetgo2shipping.com";
+const siteUrl = "https://fleetgo22shipping.com";
+const frontEndUrl = "https://fleetgo22shipping.com";
 
 module.exports = {
   name: "Fleet Go2 Shipping",
